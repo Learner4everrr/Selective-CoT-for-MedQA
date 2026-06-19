@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+medqa/
+
+# Data and generated artifacts
+data/
+logs/
+results/
+outputs/
+checkpoints/
+models/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# SLURM and cluster outputs
+slurm-*.out
+past_slurm/
+slurm_scripts_*/
+
+# Analysis outputs
+plotting/
+*.ipynb_checkpoints/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Development backup file
+model_manager/model_manager copy.py
